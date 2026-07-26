@@ -18,9 +18,16 @@ This project presents an interactive Power BI dashboard built using the Amazon S
 - Data Visualization
 - Data Analysis
 
-## 📷 Dashboard Preview
+## Dashboard Preview
 
-![Dashboard](dashboard.png)
+### Dashboard 1
+![Dashboard 1](dashboard1.png)
+
+### Dashboard 2
+![Dashboard 2](dashboard2.png)
+
+### Dashboard 3
+![Dashboard 3](dashboard3.png)
 
 ## 📈 Key Insights
 - Standard Class is the most preferred shipping mode.
